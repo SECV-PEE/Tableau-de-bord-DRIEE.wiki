@@ -4,7 +4,7 @@
 * webpack performance recommendations: 
   You can limit the size of your bundles by using import() or require.ensure to lazy load some parts of your application.
   For more info visit https://webpack.js.org/guides/code-splitting/
-* Pour ajouter la possibilité de preview, et simplifier les workflows de déploiement, passer de github pages à Vercel (https://vercel.com/)
+* Pour ajouter la possibilité de preview, et simplifier les workflows de déploiement, passer de github pages à Vercel (https://vercel.com/ -> se connecter avec github - repo déjà existant à l'url https://tableau-de-bord-driee.vercel.app/) 
 
 > Front-end
 * Rendre la page full-responsive (version mobile buggée - app bar)
