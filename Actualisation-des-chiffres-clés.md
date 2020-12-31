@@ -44,7 +44,7 @@ Il y a dans ce fichier plus de sections que pour l'intro, alors je remets la lis
 1. enr
 1. terr
 
-Chaque section décrit donc les chiffres clés des encadrés oranges, dans la valeur "datas", mais on y trouve aussi le titre de chaque section, dans la valeur "nom" (attention il s'agit du titre affiché sur le site, voir [cette page](https://github.com/SECV-PEE/Tableau-de-bord-DRIEE/wiki/Titres) pour la modification des textes du site).
+Chaque section décrit donc les chiffres clés des encadrés oranges, dans la valeur "datas", mais on y trouve aussi le titre de chaque section, dans la valeur "nom" (attention il s'agit du titre affiché sur le site, voir [cette page](https://github.com/SECV-PEE/Tableau-de-bord-DRIEE/wiki/Changer-les-titres-et-les-textes) pour la modification des textes du site).
 
 Il y a aussi la valeur "intro" qui correspond au texte de l'encadré "De quoi parle-t-on ?" en début de section (pour la section air par exemple).
 Et aussi la valeur "outro" qui elle correspond au texte de l'encadré "En savoir plus" en fin de section.
