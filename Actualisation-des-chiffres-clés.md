@@ -22,7 +22,7 @@ Les noms des sections sont assez explicites mais je vous mets la liste ici pour 
 1. chaleur
 1. enr
 
-C'est aussi dans ce fichier que l'on met le logo correspondant à chaque section: pour chaque section, on a une valeur "img" qui correspond au nom du fichier image, que l'on a placé dans la bonne section Image correspondante (voir [cette page](https://github.com/SECV-PEE/Tableau-de-bord-DRIEE/wiki/Modifier_des_images) pour tout savoir sur le stockage des images)
+C'est aussi dans ce fichier que l'on met le logo correspondant à chaque section: pour chaque section, on a une valeur "img" qui correspond au nom du fichier image, que l'on a placé dans la bonne section Image correspondante (voir [cette page](https://github.com/SECV-PEE/Tableau-de-bord-DRIEE/wiki/Emplacement-des-images) pour tout savoir sur le stockage des images)
 
 ### sections.json
 
@@ -55,4 +55,4 @@ Enfin, au tout début de ce fichier, on y trouve les valeurs des ronds de couleu
 
 ![ces ronds](https://github.com/SECV-PEE/Tableau-de-bord-DRIEE/blob/master/wiki/Screenshot%202020-12-31%20at%2003.07.23.png)
 
-Ils sont organisés selon leur position: les cercles jaunes, qui sont donc placés en haut, sont dans la section "accueil" puis "up", et les deux cercles verts sont dans la section "accueil" puis "down". Le champ "description" correspond au texte qui apparaît quand on passe la souris, et le champ "img" correspond au nom des fichiers images des icônes présents sur chaque cercle (idem que pour les autres champs img, ces images seront stockées comme indiqué sur [la page suivante](https://github.com/SECV-PEE/Tableau-de-bord-DRIEE/wiki/Images)). Il y a aussi le champ "img_size" sous la forme [x, y], qui donne la largeur et la hauteur de chaque image. Ces deux champs ne seront pas à modifier normalement.
+Ils sont organisés selon leur position: les cercles jaunes, qui sont donc placés en haut, sont dans la section "accueil" puis "up", et les deux cercles verts sont dans la section "accueil" puis "down". Le champ "description" correspond au texte qui apparaît quand on passe la souris, et le champ "img" correspond au nom des fichiers images des icônes présents sur chaque cercle (idem que pour les autres champs img, ces images seront stockées comme indiqué sur [la page suivante](https://github.com/SECV-PEE/Tableau-de-bord-DRIEE/wiki/Emplacement-des-images)). Il y a aussi le champ "img_size" sous la forme [x, y], qui donne la largeur et la hauteur de chaque image. Ces deux champs ne seront pas à modifier normalement.
