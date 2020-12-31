@@ -35,5 +35,5 @@ Pour ajouter un encadré _En savoir plus_, notamment pour la section Précarité
 ### on remplit le champ outro en insérant le texte entre les guillemets vides
 ![](https://github.com/SECV-PEE/Tableau-de-bord-DRIEE/blob/master/wiki/Screenshot%202020-12-31%20at%2003.54.24.png)
 
-### puis on décommente le texte ici en vert en effaçant les <-- et --> du début et de la fin
+### puis on décommente le texte ici en vert en effaçant les <!-- et --> du début et de la fin
 ![](https://github.com/SECV-PEE/Tableau-de-bord-DRIEE/blob/master/wiki/Screenshot%202020-12-31%20at%2003.54.06.png)
