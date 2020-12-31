@@ -4,7 +4,8 @@
 * webpack performance recommendations: 
   You can limit the size of your bundles by using import() or require.ensure to lazy load some parts of your application.
   For more info visit https://webpack.js.org/guides/code-splitting/
-* Pour ajouter la possibilité de preview, et simplifier les workflows de déploiement, passer de github pages à Vercel (https://vercel.com/ -> se connecter avec github - repo déjà existant à l'url https://tableau-de-bord-driee.vercel.app/) 
+* Pour ajouter la possibilité de preview, et simplifier les workflows de déploiement, passer de github pages à Vercel (https://vercel.com/ -> se connecter avec github - repo déjà existant à l'url https://tableau-de-bord-driee.vercel.app/)
+* Les scripts js (surtout de la Page1_consommation) sont facilement optimisables, beaucoup de répétition inutile du code, et un problème: quand on sélectionne une EPCI sur la carte, les treemap et pie se mettent bien à jour, mais quand on change d'année (en ayant toujours l'EPCI sélectionnée), les treemap et pie reviennent en vision régionale, et il faut recliquer sur les EPCI pour obtenir les données voulues
 
 > Front-end
 * Rendre la page full-responsive (version mobile buggée - app bar)
